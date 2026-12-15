@@ -19,7 +19,9 @@ describe('HomePage Component', () => {
         <HomePage />
       </MemoryRouter>,
     );
-    const link = screen.getByRole('link', { name: /Neue Terminumfrage erstellen/i });
+    const link = screen.getByRole('link', {
+      name: /Neue Terminumfrage erstellen/i,
+    });
     expect(link).toHaveAttribute('href', '/create');
   });
 });

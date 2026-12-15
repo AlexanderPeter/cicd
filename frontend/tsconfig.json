@@ -14,21 +14,9 @@
     "declaration": true,
     "declarationMap": true,
     "emitDeclarationOnly": false,
-    "types": [
-      "jest"
-    ],
-    "typeRoots": [
-      "./node_modules/@types"
-    ]
+    "types": ["jest"],
+    "typeRoots": ["./node_modules/@types"]
   },
-  "include": [
-    "src",
-    "scripts",
-    "src/**/*.d.ts",
-    "e2e/**/*.ts"
-  ],
-  "exclude": [
-    "node_modules",
-    "build"
-  ]
+  "include": ["src", "scripts", "src/**/*.d.ts", "e2e/**/*.ts"],
+  "exclude": ["node_modules", "build"]
 }

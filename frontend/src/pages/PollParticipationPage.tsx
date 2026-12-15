@@ -149,7 +149,9 @@ export default function PollParticipationPage() {
                       <input
                         type="text"
                         placeholder="Max Mustermann"
-                        {...register('participantName', { required: 'This field is required' })}
+                        {...register('participantName', {
+                          required: 'This field is required',
+                        })}
                         className={errors.participantName ? 'input error' : 'input'}
                       />
                     </td>

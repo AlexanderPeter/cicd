@@ -42,7 +42,7 @@ export default function CreatePollPage() {
     } catch (err) {
       // Fallback
       inputRef.current?.select();
-      document.execCommand("copy");
+      document.execCommand('copy');
     }
   };
 
@@ -105,7 +105,9 @@ export default function CreatePollPage() {
                 <input
                   type="text"
                   placeholder="Meeting"
-                  {...register('pollTitle', { required: 'This field is required' })}
+                  {...register('pollTitle', {
+                    required: 'This field is required',
+                  })}
                   className={errors.pollTitle ? 'input error' : 'input'}
                 />
                 {isSubmitted && errors.pollTitle?.type === 'required' && (
